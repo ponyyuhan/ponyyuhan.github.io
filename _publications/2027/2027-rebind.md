@@ -14,5 +14,4 @@ authors:
   - Stefan Schmid
 links:
   OpenReview: https://openreview.net/forum?id=MmN81mAPRY
-  PDF: https://openreview.net/pdf?id=MmN81mAPRY
 ---
